@@ -1,0 +1,26 @@
+{
+  "name": "us-carpentry-layout-math",
+  "version": "1.0.0",
+  "description": "Deterministic US residential carpentry, stair stringer, deck spacing, guard baluster, roof rafter, concrete, and tile layout formulas.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "scripts": {
+    "test": "node --test test/math.test.mjs"
+  },
+  "keywords": [
+    "carpentry",
+    "construction",
+    "irc",
+    "stair-stringer",
+    "decking",
+    "rafter",
+    "concrete",
+    "tile-layout"
+  ],
+  "homepage": "https://chalklinegrid.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ryze103197/us-carpentry-layout-math.git"
+  },
+  "license": "MIT"
+}
